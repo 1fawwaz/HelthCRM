@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+@layer components {
+  .input-base {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm
+      placeholder:text-slate-400 focus:border-brand-500 focus:outline-none
+      focus:ring-2 focus:ring-brand-500/20 disabled:bg-slate-100
+      disabled:text-slate-500 transition-colors;
+  }
+  .label-base {
+    @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-600;
+  }
+}
+
+/* Highlight flash for AI-populated fields */
+.ai-filled {
+  animation: aiFill 1.6s ease-out;
+}
+@keyframes aiFill {
+  0% { background-color: #dbeafe; box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25); }
+  100% { background-color: transparent; box-shadow: none; }
+}

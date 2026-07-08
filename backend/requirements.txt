@@ -1,0 +1,23 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+SQLAlchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+python-dotenv==1.0.1
+
+# LangGraph / LangChain / Groq
+# langchain-core is intentionally left unpinned; langchain/langgraph/langchain-groq
+# will each pull a compatible version and pip's resolver will reconcile them.
+langgraph==0.2.62
+langchain==0.3.13
+langchain-groq==0.2.3
+
+# Utilities
+python-multipart==0.0.20
+httpx==0.28.1
+
+# Dev / testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
